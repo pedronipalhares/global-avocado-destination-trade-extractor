@@ -1,0 +1,23 @@
+{
+  "name": "Global · Avocado destination trade",
+  "hosts": [
+    "comtradeapi.un.org"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_avocado_destination_trade",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_AVOCADO_DESTINATION_IMPORTS_MONTHLY.csv",
+          "GLOBAL_AVOCADO_DESTINATION_IMPORTS_MONTHLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
