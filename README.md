@@ -4,7 +4,7 @@ Compare avocado import growth across destinations. Avoid counting re-exports twi
 
 **Fresh produce** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
 
-> **Run timed out** · The offline suite passed. The live check reached its time limit before a complete result was verified. Allow additional time for the initial download.
+> **Download verified** · The live run produced 2 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
 ## Data and method
 
